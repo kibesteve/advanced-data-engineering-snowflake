@@ -65,4 +65,4 @@ jobs:
           -D "env='${{env.DEPLOY_ENV}}'" \
           --database=COURSE_REPO \
           --schema=PUBLIC
-          --Remerge
+      # Adding comment for remerge 
